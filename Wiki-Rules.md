@@ -1,5 +1,5 @@
 # General guidelines for editing the wiki
-### **Attention**: this is a modification made from the rules for the [SFML project](/SFML)
+### **Attention**: this is a modification made from the rules for the [SFML project](/LaurentGomila/SFML)
 
 ## Main rules
 
