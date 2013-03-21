@@ -7,7 +7,7 @@ These are the necessary steps to work with eclipse and egit:
 
 1. **JDK**: You will need a JDK to compile project.. Installation of the JDK is out of this scope.  We are working with 1.6 minimum specification.  No tested yet with 1.7 (can you please?)
 
-1. **Eclipse**:  Download the last version from the [[eclipse web page|http://www.eclipse.org/downloads/]]. At the moment i'm writing this wiki the last version is [[Eclipse Juno|http://www.eclipse.org/downloads/]].
+1. **Eclipse**:  Download the latest version from the [[eclipse web page|http://www.eclipse.org/downloads/]]. At the moment i'm writing this wiki the last version is [[Eclipse Juno|http://www.eclipse.org/downloads/]].
 We encourage you to download the "Eclipse IDE for Java Developers" version.. but you can do whatever you want.
 Decompress the binary and install it whatever you have all software.
 
