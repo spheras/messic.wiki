@@ -18,4 +18,8 @@ This project is still very young, it was born in our minds on the second week of
 
 ## Main Categories
 
-asdfasdf
+* [[Development Conventions|Development-Conventions]]
+* [**Eclipse IDE**](Development-Conventions:-EclipseIDE)
+* Eclipse + Git
+* Maven project
+* Java code
