@@ -1,10 +1,10 @@
-# Welcome to the messic wiki!
+## WELCOME
+
+**_Welcome to the messic wiki!_**
 
 Messic comes from the union of two words:
   - **Mess**: _A dirty or untidy state of things or of a place_
   - **Music**: _Vocal or instrumental sounds (or both) combined in such a way as to produce beauty of form, harmony, and expression of emotion_
-
-***
 
 The aim for the project is to convert this mess of music in a real ordered music, an ordered catalog musi and play it in a confortable way.  The main characteristics will be:
 
@@ -16,3 +16,6 @@ The aim for the project is to convert this mess of music in a real ordered music
 
 This project is still very young, it was born in our minds on the second week of march on 2013.. so.. the time now is for contributors to finish the first alpha version.  You will understand so  that the information for the moment is very short.  We are doing our best to do this project and we hope you will understand and collaborate with us.
 
+## Main Categories
+
+asdfasdf
