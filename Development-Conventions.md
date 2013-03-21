@@ -2,7 +2,7 @@
 
 Here we list some of our development conventions to take in consideration.  Please see them before any contribution to de development.
 
-* [**Eclipse IDE**](EclipseIDE.md)
+* [**Eclipse IDE**](EclipseIDE)
 * Eclipse + Git
 * Maven project
 * Java code
