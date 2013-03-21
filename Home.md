@@ -20,9 +20,9 @@ This project is still very young, it was born in our minds on the second week of
 
 1. [[FAQ|FAQ]]
 1. [[Development Conventions|Development-Conventions]]
-    2. [[Eclipse IDE|Development-Conventions:-Eclipse-IDE]]
-    2. Eclipse + Git
-    2. Maven project
-    2. Java code
+    1. [[Eclipse IDE|Development-Conventions:-Eclipse-IDE]]
+    1. Eclipse + Git
+    1. Maven project
+    1. Java code
 1. [[License]]
 
