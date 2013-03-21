@@ -18,9 +18,9 @@ This project is still very young, it was born in our minds on the second week of
 
 ## Main Categories
 
-1. [[FAQ]]
+1. [[FAQ|FAQ]]
 1. [[Development Conventions|Development-Conventions]]
-2. [[Eclipse IDE|eclipseide]](Development-Conventions:-EclipseIDE)
+2. [[Eclipse IDE|Development-Conventions:-Eclipse-IDE]]
 2. Eclipse + Git
 2. Maven project
 2. Java code
