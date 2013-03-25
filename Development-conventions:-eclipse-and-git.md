@@ -21,9 +21,9 @@ After that you have a new tree exploring where you can clone a Git repository.  
 The next window will ask you the name and location for the cloned repository.  Remember that you need to clone, make a full copy of the remote repository into your local disk. You must copy the url to github messic, this url is at the home messic project in github.. **https://github.com/spheras/messic.git**
 So, put it in the eclipse window asking you the url for the cloned git project and complete the user and password fields (you must be a registered github member in order to download the code).. press next
 After that, the clone window will ask to you what branches to clone, it's only necessary the master branch (for the moment).. press next again
-The last page for this clone wizard window ask to you the destination folder. My suggestion is: modify the directory and put at the same level of your new messic workspace.. i mean:
-_if your workspace is under: /home/myuser/develop/workspaces/messic_
-_then put the git folder at: /home/myuser/develop/workspaces/messic.git_
-that's all, press finish
+The last page for this clone wizard window ask to you the destination folder. My suggestion is: modify the directory and put at the same level of your new messic workspace.. i mean: _if your workspace is under: /home/myuser/develop/workspaces/messic_,_then put the git folder at: /home/myuser/develop/workspaces/messic.git_. That's all, press finish
+1. **Eclipse Project**: It's useful to have a basic eclipse project with all the project structure.. To do this, go to File->new->Project->General->Project.  At the new window put a project name like: _messic_git. Uncheck 'use default location' and browse to the previously git location (for instance: /home/myuser/develop/workspaces/messic.git...  This will create a basic project with all the structure.. It's useful to get a comprhensive overview of the project and files outside the java scope.
+
+That's all, the last note is about the ignore files.. Remember! If you create a new project, you MUST ignore all eclipse project files like .project, .classpath, bin folder, target folder, ... We only upload the source code and related.. non binaries (generated), non eclipse files, or other similar files.  THANKS!
 
 
