@@ -22,10 +22,8 @@ The next window will ask you the name and location for the cloned repository.  R
 So, put it in the eclipse window asking you the url for the cloned git project and complete the user and password fields (you must be a registered github member in order to download the code).. press next
 After that, the clone window will ask to you what branches to clone, it's only necessary the master branch (for the moment).. press next again
 The last page for this clone wizard window ask to you the destination folder. My suggestion is: modify the directory and put at the same level of your new messic workspace.. i mean:
-
-if your workspace is under: /home/myuser/develop/workspaces/messic
-then put the git folder at: /home/myuser/develop/workspaces/messic.git
-
+_if your workspace is under: /home/myuser/develop/workspaces/messic_
+_then put the git folder at: /home/myuser/develop/workspaces/messic.git_
 that's all, press finish
 
 
