@@ -24,6 +24,8 @@ After that, the clone window will ask to you what branches to clone, it's only n
 The last page for this clone wizard window ask to you the destination folder. My suggestion is: modify the directory and put at the same level of your new messic workspace.. i mean: _if your workspace is under: /home/myuser/develop/workspaces/messic_,_then put the git folder at: /home/myuser/develop/workspaces/messic.git_. That's all, press finish
 1. **Eclipse Project**: It's useful to have a basic eclipse project with all the project structure.. To do this, go to File->new->Project->General->Project.  At the new window put a project name like: _messic_git. Uncheck 'use default location' and browse to the previously git location (for instance: /home/myuser/develop/workspaces/messic.git...  This will create a basic project with all the structure.. It's useful to get a comprhensive overview of the project and files outside the java scope.
 
-That's all, the last note is about the ignore files.. Remember! If you create a new project, you MUST ignore all eclipse project files like .project, .classpath, bin folder, target folder, ... We only upload the source code and related.. non binaries (generated), non eclipse files, or other similar files.  THANKS!
+***
+
+> That's all, the last note is about the ignore files.. Remember! If you create a new project, **you MUST ignore all eclipse project files** like .project, .classpath, bin folder, target folder, ... We only upload the source code and related.. non binaries (generated), non eclipse files, or other similar files.  THANKS!
 
 
