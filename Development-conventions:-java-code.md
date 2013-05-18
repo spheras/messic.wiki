@@ -1,6 +1,5 @@
 # JAVA CODE
 
-***
 
 ## Formatter
 Java code must follow maven conventions about formatting code. 
