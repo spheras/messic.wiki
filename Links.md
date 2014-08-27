@@ -17,7 +17,7 @@ Using YouTube API to embed videos dinamically on your web site.
 http://acuriousanimal.com/blog/2011/11/02/using-youtube-api-to-embed-videos-on-your-web-site/
 
 ### Spring Security
-Spring security for a rest API
+Spring security for a rest API.
 http://www.baeldung.com/2011/10/31/securing-a-restful-web-service-with-spring-security-3-1-part-3/
 
 ### Cling
@@ -25,5 +25,9 @@ Cling is a UPnP-compatible software stack for Java environments. The project's g
 http://4thline.org/projects/cling
 
 ### Wikipedia API
-MediaWiki API documentation page 
+MediaWiki API documentation page.
 http://en.wikipedia.org/w/api.php
+
+### MAC Applications
+How to create simple Mac apps from shell scripts.
+https://mathiasbynens.be/notes/shell-script-mac-apps
