@@ -11,3 +11,7 @@ http://www.freedb.org/
 ### Discogs
 Discover new music. Track your collection and wantlist. Contribute to the database. Buy & Sell in the Marketplace.
 http://www.discogs.com/
+
+### Youtube API
+Using YouTube API to embed videos dinamically on your web site. 
+http://acuriousanimal.com/blog/2011/11/02/using-youtube-api-to-embed-videos-on-your-web-site/
