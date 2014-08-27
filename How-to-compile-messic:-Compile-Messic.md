@@ -1,7 +1,8 @@
 It is very easy to compile messic thanks to maven.  If you don't know nothing about [maven](http://maven.apache.org/), then you should learn a bit before at the web.
 
 The first step is to download the whole project, and once done, you only need to launch maven over the messic project:  [folder_where_downloaded_messic]/messic
-From ther launch:
+
+From there launch:
 `mvn clean install`
 
 After that, all the projects will compile... really all, except one (assembly).
