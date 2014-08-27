@@ -2,9 +2,7 @@
 
 **_Welcome to the messic wiki!_**
 
-1. [[FAQ|FAQ]]
 1. [[Usage|Usage]]
-1. [[RoadMap|Roadmap]]
 1. [[Development Conventions|Development-Conventions]]
     1. [[Eclipse IDE|Development-Conventions:-Eclipse-IDE]]
     1. [[Eclipse + Git|Development-Conventions:-Eclipse-And-git]]
