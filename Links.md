@@ -19,3 +19,11 @@ http://acuriousanimal.com/blog/2011/11/02/using-youtube-api-to-embed-videos-on-y
 ### Spring Security
 Spring security for a rest API
 http://www.baeldung.com/2011/10/31/securing-a-restful-web-service-with-spring-security-3-1-part-3/
+
+### Cling
+Cling is a UPnP-compatible software stack for Java environments. The project's goals are strict specification compliance, complete, clean and extensive APIs, as well as rich SPIs for easy customization. 
+http://4thline.org/projects/cling
+
+### Wikipedia API
+MediaWiki API documentation page 
+http://en.wikipedia.org/w/api.php
