@@ -15,3 +15,7 @@ http://www.discogs.com/
 ### Youtube API
 Using YouTube API to embed videos dinamically on your web site. 
 http://acuriousanimal.com/blog/2011/11/02/using-youtube-api-to-embed-videos-on-your-web-site/
+
+### Spring Security
+Spring security for a rest API
+http://www.baeldung.com/2011/10/31/securing-a-restful-web-service-with-spring-security-3-1-part-3/
