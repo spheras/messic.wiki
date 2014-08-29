@@ -3,7 +3,7 @@
 **_Welcome to the messic wiki!_**
 
 1. [[Usage|Usage]]
-1. [[API|Messic API:-Messic-API]]
+1. [[Messic API|Messic API:-Messic-API]]
 1. [[Development Conventions|Development-Conventions]]
     1. [[Eclipse IDE|Development-Conventions:-Eclipse-IDE]]
     1. [[Eclipse + Git|Development-Conventions:-Eclipse-And-git]]
