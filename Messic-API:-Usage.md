@@ -5,6 +5,22 @@ Messic API allows to external applications to connect with messic database, push
 
 The purpose of this wiki is to give a basic overview of the API, and explain the basic usage following a set of examples.  For the moment, there is no a detailed documentation of the API, with a lot of examples, but we hope that it is the minimal enough to start using the messic API.  In any case, any question regarding the API can be launched at the google group forum, and we or the community will try to answer you as soon as possible.
 
-## The most basic, the login
+The purpose to use the api provided by messic could be very diverse.  For example, an user could build an external client to play the messic music, or just to connect the messic database with another system, or whatever idea you have in your mind.
+
+## The most basic
+
+Before starting to explain the API, it's necessary to give a simple description of how are the communications between any possible client and the messic service.
+
+Messic is constructed in JAVA language. It is divided basically in six layers:
+
+1. The Data model, which are those packages responsibles with the communication with the database.
+1. The Core, in charge of the bussiness logics of messic.
+1. The web facade, exposing the REST API to connect with the core, and also the web pages for the web client constructed for messic.
+1. The Web container (jetty) which is the responsible to publish the messic web facade over a web server.
+1. The OSGI framework (felix) where are deployed all the messic bundles (included some messic plugins), and jetty bundles.  Therefore, the OSGI framework contains all the previous described bundles. This could be considered as the messic service.
+1. The messic monitor application, is an independent application. It is responsible to monitor the status of the messic service, launching it or stopping it when necessary.
+
+
+
 
 
