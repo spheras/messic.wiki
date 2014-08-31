@@ -64,12 +64,12 @@ We need to do a POST to this URL, sending a valid username and password.  The in
 `curl --data "j_username=messicUser&j_password=messicPassword" http://192.168.0.100:8080/messic/messiclogin`
 
 The response is the following:
-`{`
-  `"success":true, `
-  `"targetUrl" : "null",`
-  `"userId" : "messicUser" , `
-  `"messic_token":"a12f515c-815c-42af-949c-e5f549825297"`
-`}`
+`{
+  "success":true, 
+  "targetUrl" : "null",
+  "userId" : "messicUser" , 
+  "messic_token":"a12f515c-815c-42af-949c-e5f549825297"
+}`
 
 
 
