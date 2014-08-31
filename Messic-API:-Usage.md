@@ -22,5 +22,28 @@ Messic is constructed in JAVA language. It is divided basically in six layers:
 
 ![General Overview](https://raw.githubusercontent.com/spheras/messic/master/resources/images/wiki/generalArchitecture.png)
 
+This is a necessary generic overview to understand what's the process to comunicate with the messic service.  Once explained this, is an easy question to understand that the messic core is exposed to any third client as a REST api through the web container.  So, you only need to do a REST client in order to communicate with the messic service (for sure,  the messic service must be launched and listening).
+
+## URL and PORTS
+So, messic service is always listening to give you all the information you need. But whats the URL you need to attack in order to retrieve any information?  Of course, it depends. The messic monitor can says to you this easily.  It is the same URL when you launch the default messic web client. ... something like for example:
+
+`http://192.168.0.100:8080/messic`
+
+This example could be the base url to attack messic. It means that we are connecting with the ip (192.168.0.100), through the port 8080 (and without security, http).
+
+Messic is listening at the machine where you have launched it, and at the port you have configured (if you have configured none, messic try to get any free port).  Please, pay attention to the security (https or http), because it could be different at each case.  The security can be activated at each time.
+
+If you can access to the messic installation folder, there is a way to know what's the current port, and if the security is activated or not.  You only need to read the file "currentport". This file is created each time messic is launched, and give you the possibility to know what is the current port and if it have been launched through http or https.
+
+This is an example of this file:
+
+`#The last launched port of messic
+#Sun Aug 31 16:06:54 CEST 2014
+currentPort=8085
+secured=false
+`
+
+
+
 
 
