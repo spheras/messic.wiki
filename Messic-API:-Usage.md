@@ -37,8 +37,7 @@ If you can access to the messic installation folder, there is a way to know what
 
 This is an example of this file:
 
-`#The last launched port of messic
-#Sun Aug 31 16:06:54 CEST 2014
+`
 currentPort=8085
 secured=false
 `
