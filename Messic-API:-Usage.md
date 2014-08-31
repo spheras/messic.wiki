@@ -72,7 +72,7 @@ The response is the following:
   "messic_token":"a12f515c-815c-42af-949c-e5f549825297"
 }`
 
-Congratulations! You have just logged at Messic. You know must stored this messic_token, because it is your key to acces to other resources at messic.
+**Congratulations!** You have just logged at Messic. You know must stored this messic_token, because it is your key to acces to other resources at messic.
 
 
 
