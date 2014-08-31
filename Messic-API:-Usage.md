@@ -65,12 +65,14 @@ We need to do a POST to this URL, sending a valid username and password.  The in
 
 The response is the following:
 
-`{
+``` haxe
+{
   "success":true, 
   "targetUrl" : "null",
   "userId" : "messicUser" , 
   "messic_token":"a12f515c-815c-42af-949c-e5f549825297"
-}`
+}
+```
 
 **Congratulations!** You have just logged at Messic. You know must stored this messic_token, because it is your key to acces to other resources at messic. 
 
