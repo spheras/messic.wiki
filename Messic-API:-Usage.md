@@ -45,5 +45,9 @@ Ok. Your are now ready to start connecting with the messic service, but you can'
 
 > This is a problem for the DLNA services, due to the fact that they cannot implement any security extension.  Currently, to allow this, the security is desactivated for DLNA devices.  So, be awareness of this.
 
+This is what the API explain about the login services, at the current version (1.0.0-alpha):
+
+![login service screenshot](https://raw.githubusercontent.com/spheras/messic/master/resources/images/wiki/loginservice.png)
+
 
 
