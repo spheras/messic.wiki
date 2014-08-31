@@ -77,17 +77,18 @@ The response is the following:
 Once you have logged at the messic service you can acces to the rest of resources adding this token as part of the URL or as an http header.
 
 This is an example captured using firebug.  You can see there the messic_token variable as a header value.
-
-`Accept	application/json, text/javascript, */*; q=0.01`
-`Accept-Encoding	gzip, deflate`
-`Accept-Language	en`
-`Connection	keep-alive`
-`Cookie	JSESSIONID=1lh1iio36ium311xrvlbjlp540; messic_login_cookie=`
-`Host	192.168.0.100`
-`Referer	http://192.168.0.100/messic/login.do`
-`User-Agent	Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:31.0) Gecko/20100101 Firefox/31.0`
-`X-Requested-With	XMLHttpRequest`
-`messic_token	9b9d652f-3bcc-4ff7-9867-9a9512ba435a`
+``` haxe
+Accept	application/json, text/javascript, */*; q=0.01
+Accept-Encoding	gzip, deflate
+Accept-Language	en
+Connection	keep-alive
+Cookie	JSESSIONID=1lh1iio36ium311xrvlbjlp540; messic_login_cookie=
+Host	192.168.0.100
+Referer	http://192.168.0.100/messic/login.do
+User-Agent	Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:31.0) Gecko/20100101 Firefox/31.0
+X-Requested-With	XMLHttpRequest
+messic_token	9b9d652f-3bcc-4ff7-9867-9a9512ba435a
+```
 
 But you can also include the messic_token as other parameter. The following is an url to obtain an album cover:
 
