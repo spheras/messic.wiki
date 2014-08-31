@@ -49,5 +49,14 @@ This is what the API explain about the login services, at the current version (1
 
 ![login service screenshot](https://raw.githubusercontent.com/spheras/messic/master/resources/images/wiki/loginservice.png)
 
+What you can read here is that the service to retrieve a messic token is the "/messiclogin". The method to retrieve this information is a POST, sending the username and password by the variables j_username and j_password.  This service will return a messic token when validating the username and password, and this token should be used in every other call you want to do to obtain other information.  We will see this later.  Let's try to do an small example with the login service. 
+
+Let's suppose that our base url is the following:
+`http://192.168.0.100:8080/messic`
+So, to construct the url to get the token should be:
+`http://192.168.0.100:8080/messic/messiclogin`
+We need to do a POST to this URL, sending a valid username and password.  The incoming information will be at json format.  For the example purposes, we will use a jquery code:
+
+
 
 
