@@ -106,11 +106,11 @@ One illustrative example of the use of messic API could be the Author services. 
 
 Above is a capture of one author service. This service return the list of all authors at the messic database. To retrieve this information the only thing you need to do is to the following url:
 
-`http://192.168.0.100:8080/messic/authors`
+`http://192.168.0.100:8080/messic/services/authors`
 
 but, remember! you need the messic token! So, you can send a GET with this information at the header of the petition, or adding the token information at the url, like this:
 
-`http://192.168.0.100:8080/messic/authors?messic_token=9b9d652f-3bcc-4ff7-9867-9a9512ba435a`
+`http://192.168.0.100:8080/messic/services/authors?messic_token=9b9d652f-3bcc-4ff7-9867-9a9512ba435a`
 
 Here an example of the returned information, as JSON format.
 
@@ -121,7 +121,7 @@ Here an example of the returned information, as JSON format.
 
 But there are a set of parameters that you can use also (there are explained at the api doc). For example, the filterName param:
 
-`http://192.168.0.100:8080/messic/authors?filtername=Kubelik&messic_token=9b9d652f-3bcc-4ff7-9867-9a9512ba435a`
+`http://192.168.0.100:8080/messic/services/authors?filtername=Kubelik&messic_token=9b9d652f-3bcc-4ff7-9867-9a9512ba435a`
 
 You must read all the posibilities that the API gives to you in order to retrieve the information you need at each moment.  
 
