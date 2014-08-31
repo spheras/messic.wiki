@@ -60,6 +60,8 @@ So, to construct the url to get the token should be:
 
 `http://192.168.0.100:8080/messic/messiclogin`
 
+> messiclogin service is the only one which doesn't have the "services" context.  It's directly behind messic: /messic/messiclogin
+
 We need to do a POST to this URL, sending a valid username and password.  The incoming information will be at JSON format.  For the example purposes, I will show you a linux [curl](http://linux.about.com/od/commands/l/blcmdl1_curl.htm) command to make a post:
 
 `curl --data "j_username=messicUser&j_password=messicPassword" http://192.168.0.100:8080/messic/messiclogin`
