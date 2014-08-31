@@ -37,9 +37,10 @@ If you can access to the messic installation folder, there is a way to know what
 
 This is an example of this file:
 
-`currentPort=8085`
-`secured=false`
-
+``` haxe
+currentPort=8085
+secured=false
+```
 ## Login, nothing without login before
 Ok. Your are now ready to start connecting with the messic service, but you can't get anything without login first at the service. This means, that any external rest client should login first, and then start retrieving information.
 
