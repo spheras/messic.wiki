@@ -20,7 +20,7 @@ Messic is constructed in JAVA language. It is divided basically in six layers:
 1. The OSGI framework (felix) where are deployed all the messic bundles (included some messic plugins), and jetty bundles.  Therefore, the OSGI framework contains all the previous described bundles. This could be considered as the messic service.
 1. The messic monitor application, is an independent application. It is responsible to monitor the status of the messic service, launching it or stopping it when necessary.
 
-
+![General Overview](https://raw.githubusercontent.com/spheras/messic/master/resources/images/wiki/generalArchitecture.png)
 
 
 
