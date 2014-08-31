@@ -72,7 +72,29 @@ The response is the following:
   "messic_token":"a12f515c-815c-42af-949c-e5f549825297"
 }`
 
-**Congratulations!** You have just logged at Messic. You know must stored this messic_token, because it is your key to acces to other resources at messic.
+**Congratulations!** You have just logged at Messic. You know must stored this messic_token, because it is your key to acces to other resources at messic. 
+
+Once you have logged at the messic service you can acces to the rest of resources adding this token as part of the URL or as an http header.
+
+This is an example captured using firebug.  You can see there the messic_token variable as a header value.
+
+`Accept	application/json, text/javascript, */*; q=0.01`
+`Accept-Encoding	gzip, deflate`
+`Accept-Language	en`
+`Connection	keep-alive`
+`Cookie	JSESSIONID=1lh1iio36ium311xrvlbjlp540; messic_login_cookie=`
+`Host	192.168.0.100`
+`Referer	http://192.168.0.100/messic/login.do`
+`User-Agent	Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:31.0) Gecko/20100101 Firefox/31.0`
+`X-Requested-With	XMLHttpRequest`
+`messic_token	9b9d652f-3bcc-4ff7-9867-9a9512ba435a`
+
+But you can also include the messic_token as other parameter. The following is an url to obtain an album cover:
+
+`http://192.168.0.100:8080/messic/services/albums/374/cover?preferredWidth=100&preferredHeight=100&messic_token=9b9d652f-3bcc-4ff7-9867-9a9512ba435a`
+
+## Retrieve List of Authors
+
 
 
 
