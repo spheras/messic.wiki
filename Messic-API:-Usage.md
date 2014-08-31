@@ -99,7 +99,24 @@ But you can also include the messic_token as other parameter. The following is a
 
 ## Retrieve List of Authors
 
+One illustrative example of the use of messic API could be the Author services.  As you can see in the following capture (remember that you can obtain all the API info from the [web page](spheras.github.io/messic/) or the messic service web app (about page).
+> Pay attention at the messic version. Depending on it, the API could change.
 
+![author service](https://raw.githubusercontent.com/spheras/messic/master/resources/images/wiki/authorservice.png)
 
+Above is a capture of one author service. This service return the list of all authors at the messic database. To retrieve this information the only thing you need to do is to the following url:
+
+`http://192.168.0.100:8080/messic/authors`
+
+but, remember! you need the messic token! So, you can send a GET with this information at the header of the petition, or adding the token information at the url, like this:
+
+`http://192.168.0.100:8080/messic/authors?messic_token=9b9d652f-3bcc-4ff7-9867-9a9512ba435a`
+
+Here an example of the returned information, as JSON format.
+
+``` haxe
+[
+{"sid":413,"code":null,"name":"Acid Trax","year":2010,"author":{"sid":412,"name":"TeKnoizer","albums":null},"cover":null,"songs":[],"artworks":[],"others":[],"genre":{"sid":306,"name":"Techno"},"comments":"Attribution-Noncommercial-Sh"},{"sid":259,"code":null,"name":"Ajan Vartija","year":2013,"author":{"sid":258,"name":"Django de la Poppavati","albums":null},"cover":null,"songs":[],"artworks":[],"others":[],"genre":{"sid":300,"name":"alternative"},"comments":""},{"sid":362,"code":null,"name":"Born in the Country","year":2014,"author":{"sid":361,"name":"FJGI","albums":null},"cover":null,"songs":[],"artworks":[],"others":[],"genre":{"sid":303,"name":"Flamenco - Jazz"},"comments":"Attribution-Noncommercial-No"},{"sid":374,"code":null,"name":"BUENA MIERDA","year":2014,"author":{"sid":373,"name":"MARISKADA SOUND","albums":null},"cover":null,"songs":[],"artworks":[],"others":[],"genre":{"sid":304,"name":"Reggae"},"comments":"Attribution-Noncommercial-Shar"},{"sid":296,"code":null,"name":"Epic Soul Factory - Volume One","year":2013,"author":{"sid":295,"name":"Epic Soul Factory","albums":null},"cover":null,"songs":[],"artworks":[],"others":[],"genre":{"sid":302,"name":"Epic"},"comments":"Attribution-Noncommercial-Shar"},{"sid":251,"code":null,"name":"Erratics","year":2014,"author":{"sid":250,"name":"Aniqatia","albums":null},"cover":null,"songs":[],"artworks":[],"others":[],"genre":{"sid":104,"name":"Rock"},"comments":"Attribution-Noncommercial-Sh"},{"sid":276,"code":null,"name":"Katzennetz...und das viele essen","year":2008,"author":{"sid":275,"name":"Brynet","albums":null},"cover":null,"songs":[],"artworks":[],"others":[],"genre":{"sid":105,"name":"Electronic"},"comments":"Attribution-Noncommercial-Shar"},{"sid":384,"code":null,"name":"lu","year":2010,"author":{"sid":383,"name":"Kubelik","albums":null},"cover":null,"songs":[],"artworks":[],"others":[],"genre":{"sid":305,"name":"Instrumental"},"comments":""},{"sid":290,"code":null,"name":"Tambores de Guerra (Single)","year":2014,"author":{"sid":289,"name":"Escarnio","albums":null},"cover":null,"songs":[],"artworks":[],"others":[],"genre":{"sid":301,"name":"Death Metal"},"comments":"Attribution-Noncommercial-Sh"}]
+```
 
 
