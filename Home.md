@@ -9,6 +9,8 @@
     1. [[Eclipse + Git|Development-Conventions:-Eclipse-And-git]]
     1. [[Java Code|Development-Conventions:-Java-Code]]
     1. [[compile|How to compile messic:-Compile-Messic]]
+1. [[Navigator Compatibility Table|Navigator-Compability-Table]]
+1. [[DLNA Compatibility Table|DLNA-Compability-Table]]
 1. [[Links|Links]]
 1. [[License]]
 
