@@ -1,5 +1,3 @@
-# Messic Compatiblity Table
-
 Following are the results obtained after launching messic at different navigators versions. Check it in order to see if your navigator is compatible or not.
 
 
