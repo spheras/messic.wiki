@@ -1,4 +1,6 @@
-Results for messic version 1.0.0
+# Messic Compatiblity Table
+
+## Results for messic version 1.0.0
 
 | Navigator     | version | SO     | Arch | Messic Compatibility |
 |---------------|---------|--------|------|----------------------|
