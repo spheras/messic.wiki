@@ -2,6 +2,7 @@
 
 **_Welcome to the messic wiki!_**
 
+1. [[Messic License]]
 1. [[Messic API|Messic-API]]
     1. [[Usage|Messic-API:-Usage]]
 1. [[Development Conventions|Development-Conventions]]
@@ -12,5 +13,4 @@
 1. [[Navigator Compatibility Table|Navigator-Compability-Table]]
 1. [[DLNA Compatibility Table|DLNA-Compability-Table]]
 1. [[Links|Links]]
-1. [[License]]
 
