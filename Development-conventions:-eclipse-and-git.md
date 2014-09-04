@@ -1,6 +1,8 @@
 ## Eclipse And GIT
 
-~~We aim you to use eclipse with git plugin.~~. [[EGit|http://www.eclipse.org/egit/]] is installed in [[Eclipse Juno|http://www.eclipse.org/downloads/]] version by default, so it's very easy to use.
+~~We aim you to use eclipse with git plugin.~~.  These are the instructions to work with GIT in eclipse, but we really aim you to use git independently from eclipse.  In any case this is our experience with git in eclipse at first stages:
+
+ [[EGit|http://www.eclipse.org/egit/]] is installed in [[Eclipse Juno|http://www.eclipse.org/downloads/]] version by default, so it's very easy to use.
 Can i work with another ide or git software? Sure! this is only a recomendation, or the way we use to do it.
 
 These are the necessary steps to work with eclipse and egit:
