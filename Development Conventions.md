@@ -1,0 +1,1 @@
+We have some development conventions. Please read them before start writing code to pull.
