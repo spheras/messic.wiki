@@ -1,3 +1,4 @@
+## Known errors
 ### Linux Error: Unable to start messic with "cannot restore segment prot after reloc: Permission denied" error in console when launching messic
 The problem is that SELinux is installed and enabled in the OS.  A possible workaround is to temporarily disable SELinux by running this in the terminal:
 
