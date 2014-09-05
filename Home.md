@@ -3,6 +3,7 @@
 **_Welcome to the messic wiki!_**
 
 1. [[Messic License|License]]
+1. [[FAQ|FAQ]]
 1. [[Messic API|Messic-API]]
     1. [[Usage|Messic-API:-Usage]]
 1. [[Development Conventions|Development-Conventions]]
