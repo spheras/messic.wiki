@@ -1,5 +1,15 @@
 # FAQ Index
 * Which navigators are compatible?
+* Does Messic use a secure protocol SSL/TLS?
+* How can I help the project?
+* Can I use Messic for free?
+* Where is the source code?
+* I want to move my music folder to other place. How can I do?
+* I don't see well some pages of messic. What can I do?
+* Can I see messic from my mobile phone or tablet?
+* Compatible Audio Formats
+* Known errors
+* Linux Error: Unable to start messic with "cannot restore segment prot after reloc: Permission denied" error in console when launching messic
 
 ## Which navigators are compatible?
 
@@ -34,13 +44,6 @@ OK, it's very easy. All the necessary information is inside your folder (include
 ##I don't see well some pages of messic. What can I do?
 Well, in the most of cases, you should upgrade your navigator. In the case you use Internet Explorer, well... it's better to change. Give an opportunity to other navigators like <a href="https://www.mozilla.org" target="_blank">firefox</a> or <a href="http://www.google.com/intl/en/chrome/" target="_blank">chrome</a>.
 
-
-Does Messic use a secure protocol SSL/TLS?
-How can I help the project?
-Can I use Messic for free?
-Where is the source code?
-I want to move my music folder to other place. How can I do?
-I don't see well some pages of messic. What can I do?
 ##Can I see messic from my mobile phone or tablet?
 It depends. We have tested some cases and usually it works, not perfectly, but works.  The best is to try and tell us your experience. We are working in this area, and also thinking to build native applications for android and ios..
 
