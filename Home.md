@@ -13,5 +13,6 @@
     1. [[Compilation|How to compile messic:-Compile-Messic]]
 1. [[Navigator Compatibility Table|Navigator-Compatibility-Table]]
 1. [[DLNA Compatibility Table|DLNA-Compatibility-Table]]
+1. [[Beta Testing|Beta-testing]]
 1. [[Links|Links]]
 
