@@ -11,3 +11,5 @@ Download the version you will test and also the following excel.  The excel file
 When you obtain the results, send them to the following email:
 messicapp@gmail.com
 
+
+[Test Protocol Messic 0.5-b](https://github.com/spheras/messic/raw/master/src/messic/etc/Test%20Protocol%20Messic%200.5-b.ods)
