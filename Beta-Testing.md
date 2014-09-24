@@ -4,7 +4,7 @@ Beta testing is not an easy question, it is a hard and serious work. The ideal t
 
 To test messic you only need to download the last beta vesion and follow some steps in order to test the whole functionality.  
 
-> Currently the last beta version is at the official download page.
+> Currently the last beta version is at the [official download page](http://spheras.github.io/messic/).
 
 We have created an excel file resuming all the minimum test to do. These are a minimum set of tests, you can improve it as long as you want, but at least do these.
 
