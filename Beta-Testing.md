@@ -10,8 +10,8 @@ We have created an excel file resuming all the minimum test to do. These are a m
 
 [Test Protocol Messic 0.5-b](https://github.com/spheras/messic/raw/master/src/messic/etc/Test%20Protocol%20Messic%200.5-b.ods) (it is an ods format, for example you can open with [Libre Office](https://www.libreoffice.org/))
 
-When you obtain the results, send them to the following email:
-messicapp@gmail.com
+> When you obtain the results, send them to the following email:
+> messicapp@gmail.com
 
 If you find a bug during the process of testing, please report it at the [issues page](https://github.com/spheras/messic/issues).  Please, detail the error as much as possible, giving all the necessary information to reproduce it.
 
