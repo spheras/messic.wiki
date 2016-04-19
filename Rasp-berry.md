@@ -1,4 +1,4 @@
-# How to Install messic on a Raspberry pi
+# How to Install messic on a Raspberry pi  (WORKING ON IT - NOT FINISHED)
 
 OK, if you are here it means that you want to install messic into a raspberry pi. We recomend install messic only on a raspberry pi 2 or higher.  (it works also on a basic raspberry pi b+, but a bit slow).
 The steps to install messic into your raspberry are very easy, but must be explained:
