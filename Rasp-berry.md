@@ -50,7 +50,7 @@ If not, then you'll need to install it manually:<br>
 #  along with this program.  If not, see <http://www.gnu.org/licenses/>.
 #
 
-echo "Starting messic..."
+echo "Starting messic for raspberry pi..."
 
 CURRENT_PATH=$(pwd)
 
