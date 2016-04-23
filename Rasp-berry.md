@@ -21,3 +21,12 @@ If it is installed you will see something similar to:<br>
 `Java HotSpot(TM) Client VM (build 24.60-b09, mixed mode)`<br>
 If not, then you'll need to install it manually:<br>
 `$ sudo apt-get install oracle-java7-jdk`<br>
+
+## Create messic for raspberry launcher
+(pending)
+## Modify your configuration
+(pending)
+## Start messic
+(pending)
+## Start Messic after boot
+(pending)
