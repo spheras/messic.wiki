@@ -16,9 +16,14 @@ And then download messic (this is the url for the .gz linux version -current ver
 Last raspbian versions don't need to install java. You can check if the oracle JVM is installed typing the following:<br>
 `$ java -version`<br>
 If it is installed you will see something similar to:<br>
-`java version "1.7.0_60"`<br>
-`Java(TM) SE Runtime Environment (build 1.7.0_60-b19)`<br>
-`Java HotSpot(TM) Client VM (build 24.60-b09, mixed mode)`<br>
+
+
+````````
+java version "1.7.0_60"
+Java(TM) SE Runtime Environment (build 1.7.0_60-b19)
+Java HotSpot(TM) Client VM (build 24.60-b09, mixed mode)
+````````
+
 If not, then you'll need to install it manually:<br>
 `$ sudo apt-get install oracle-java7-jdk`<br>
 
