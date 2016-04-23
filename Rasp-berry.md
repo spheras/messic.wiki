@@ -17,7 +17,7 @@ Last raspbian versions don't need to install java. You can check if the oracle J
 `$ java -version`<br>
 If it is installed you will see something similar to:
 `java version "1.7.0_60"`<br>
-Java(TM) SE Runtime Environment (build 1.7.0_60-b19)`<br>
-Java HotSpot(TM) Client VM (build 24.60-b09, mixed mode)`<br>
+`Java(TM) SE Runtime Environment (build 1.7.0_60-b19)`<br>
+`Java HotSpot(TM) Client VM (build 24.60-b09, mixed mode)`<br>
 If not, then you'll need to install it manually:<br>
 `$ sudo apt-get install oracle-java7-jdk`<br>
