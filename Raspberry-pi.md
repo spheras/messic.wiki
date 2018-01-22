@@ -147,6 +147,7 @@ if [ "$_IP" ]; then
   printf "My IP address is %s\n" "$_IP"
 fi
 
-exit 0````````
+exit 0
+````````
 
 After that, you can reboot the raspberry and messic will be launched on every boot.
