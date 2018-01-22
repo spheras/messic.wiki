@@ -98,6 +98,8 @@ Such way, you now have a launcher to start it manually:
 
 `$ ./messic.sh -gui false -java native -start`<br>
 
+## Getting the messic web page for the first time
+
 If you execute the previous command, messic will start loading (give it some minutes). And, finally, you could get the messic web page from a navigator inside your network, for instance, the following URL:
 
 `http://PUT_YOUR_RASPBERRY_IP_HERE:8080/messic`
@@ -108,7 +110,10 @@ Now, stop the service if you want to change the default configuration.  Remember
 
 `$ ./messic.sh -stop`<br>
 
-The configuration is inside the folder conf/configuration.properties.  Becareful touching there.
+## Configuring Messic
+The configuration is inside the folder conf/configuration.properties.  Probably the only thing you'll need to touch is the messic-musicfolder property. Put there the destination folder where you will store your music (perhaps the path to a connected external USB?)... Becareful touching there.
+
+## Start Automatically
 
 Finally, probably you'll will want to start automatically messic on each reboot....
 
