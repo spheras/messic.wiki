@@ -105,6 +105,8 @@ If you execute the previous command, messic will start loading (give it some min
 `http://PUT_YOUR_RASPBERRY_IP_HERE:8080/messic`
 
 Note: To get your raspberry IP, for instance, get it with an ifconfig commnad.
+Note2: Probably messic is waiting at the 8080 port. But you can always confirm the port which is being used by messic viewing the content of the auto generated 'currentport' file.  
+`$ cat ./currentport`<br>
 
 Now, stop the service if you want to change the default configuration.  Remember to stop the service you can always call the same launcher with the -stop parameter:
 
