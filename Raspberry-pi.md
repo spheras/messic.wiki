@@ -1,4 +1,4 @@
-# How to Install messic on a Raspberry pi  (WORKING ON IT - NOT FINISHED)
+# How to Install messic on a Raspberry pi
 
 OK, if you are here it means that you want to install messic into a raspberry pi. We recomend install messic only on a raspberry pi 2 or higher.  (it works also on a basic raspberry pi b+, but a bit slow).
 The steps to install messic into your raspberry are very easy, but must be explained:
@@ -117,6 +117,36 @@ The configuration is inside the folder conf/configuration.properties.  Probably 
 
 ## Start Automatically
 
-Finally, probably you'll will want to start automatically messic on each reboot....
+Finally, probably you'll will want to start automatically messic on each reboot.... There are different ways to do this, but probably the easiest one is modifing the /etc/rc.local file.
 
-PENDING...
+`$ sudo nano /etc/rc.local`<br>
+
+The file should be like the following
+
+````````#!/bin/bash
+#!/bin/sh -e
+#
+# rc.local
+#
+# This script is executed at the end of each multiuser runlevel.
+# Make sure that the script will "exit 0" on success or any other
+# value on error.
+#
+# In order to enable or disable this script just change the execution
+# bits.
+#
+# By default this script does nothing.
+
+cd /home/pi/Downloads/messic-1.1.0.app/
+bash ./messic.sh -gui false -java native -start
+
+
+# Print the IP address
+_IP=$(hostname -I) || true
+if [ "$_IP" ]; then
+  printf "My IP address is %s\n" "$_IP"
+fi
+
+exit 0````````
+
+After that, you can reboot the raspberry and messic will be launched on every boot.
