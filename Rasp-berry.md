@@ -31,7 +31,11 @@ If not, then you'll need to install it manually:<br>
 `$ sudo apt-get install oracle-java7-jdk`<br>
 
 ## Create messic for raspberry launcher
-(pending)
+You'll need an special launcher for messic inside the raspberry pi, because the existent launchers are prepared for a PC environment. It is an easy task. Just create a file with:
+
+`$ nano messic.sh`<br>
+
+and paste inside the following content:
 
 ````````#!/bin/bash
 #
@@ -85,11 +89,23 @@ done
 cd ..
 java -cp "$classpathVar" org.messic.starter.Starter $1 $2 $3 $4 $5
 ````````
+Press Ctrl+X and Yes, to Save the file.
+After that, give it execution permissions:
 
+`$ sudo chmod a+x messic.sh`<br>
 
-## Modify your configuration
-(pending)
-## Start messic
-(pending)
-## Start Messic after boot
-(pending)
+Such way, you now have a launcher to start it manually:
+
+`$ ./messic.sh -gui false -java native -start`<br>
+
+If you execute the previous command, messic will start loading (give it some minutes). And, finally, you could get the messic web page from a navigator inside your network, for instance, the following URL:
+
+`http://PUT_YOUR_RASPBERRY_IP_HERE:8080/messic`
+
+Note: To get your raspberry IP, for instance, get it with an ifconfig commnad.
+
+After that you can start manually changing the default configuration. Stop messic (ctrl+c) and edit the conf/config.properties manually.
+
+Finally, probably you'll will want to start automatically messic on each reboot....
+
+PENDING...
