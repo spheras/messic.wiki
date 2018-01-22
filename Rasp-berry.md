@@ -6,6 +6,9 @@ The steps to install messic into your raspberry are very easy, but must be expla
 ## Download messic from you raspberry pi.
 First, go into Downloads folder (for instance, or any other folder where you have permissions)<br>
 `$ cd /home/pi/Downloads`<br>
+
+(by the way, if you doesn't have a Downloads folder, you can create one just $ mkdir /home/pi/Downloads)
+
 And then download messic (this is the url for the .gz linux version -current version 1.1.0- check if this is the last messic version and get the last url)<br>
 `$ wget https://github.com/spheras/messic/releases/download/v1.1.0/messic-1.1.0.app-linux.tar.gz`<br>
 
