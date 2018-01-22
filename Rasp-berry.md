@@ -104,7 +104,11 @@ If you execute the previous command, messic will start loading (give it some min
 
 Note: To get your raspberry IP, for instance, get it with an ifconfig commnad.
 
-After that you can start manually changing the default configuration. Stop messic (ctrl+c) and edit the conf/config.properties manually.
+Now, stop the service if you want to change the default configuration.  Remember to stop the service you can always call the same launcher with the -stop parameter:
+
+`$ ./messic.sh -stop`<br>
+
+The configuration is inside the folder conf/configuration.properties.  Becareful touching there.
 
 Finally, probably you'll will want to start automatically messic on each reboot....
 
