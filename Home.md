@@ -14,6 +14,6 @@
 1. [[Navigator Compatibility Table|Navigator-Compatibility-Table]]
 1. [[DLNA Compatibility Table|DLNA-Compatibility-Table]]
 1. [[Beta Testing|Beta-testing]]
-1. [[RaspBerry|Rasp-berry]]
+1. [[RaspBerry pi|Raspberry-pi]]
 1. [[Links|Links]]
 
