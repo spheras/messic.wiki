@@ -151,3 +151,10 @@ exit 0
 ````````
 
 After that, you can reboot the raspberry and messic will be launched on every boot.
+
+## FAQ
+
+### Why is so slow?
+My experience with raspberry pi 3 is so good. It is very fast. On the contrary, raspberry pi 2... is OK, but not very good.
+Sometimes I had a problem with the external USB hard drive connected to the raspberry where the music was stored. It was very slow reading and saving data from that drive. The problem was the usb automount sync parameter. To modify that, just edit the /etc/usbmount/usbmount.conf file and remove the "sync" parameter.
+
