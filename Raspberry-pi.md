@@ -33,7 +33,7 @@ If not, then you'll need to install it manually:<br>
 ## Create messic for raspberry launcher
 You'll need an special launcher for messic inside the raspberry pi, because the existent launchers are prepared for a PC environment. It is an easy task. Just create a file with:
 
-`$ cd messic-1.1.0.app`
+`$ cd messic-1.1.0.app`<br>
 `$ nano messic.sh`<br>
 
 and paste inside the following content:
