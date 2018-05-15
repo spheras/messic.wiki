@@ -114,7 +114,7 @@ Now, stop the service if you want to change the default configuration.  Remember
 `$ ./messic.sh -stop`<br>
 
 ## Configuring Messic
-The configuration is inside the folder conf/configuration.properties.  Probably the only thing you'll need to touch is the messic-musicfolder property. Put there the destination folder where you will store your music (perhaps the path to a connected external USB?)... Becareful touching there.
+The configuration is inside the folder conf/configuration.properties.  Probably the only thing you'll need to touch is the messic-musicfolder property. Put there the destination folder where you will store your music (perhaps the path to a connected external USB? If you get a very slow experience opening messic albums, probably you need to modify the usb sync, just go to the last FAQ section to disable sync for usb hd)... Becareful touching there.
 
 ## Start Automatically
 
